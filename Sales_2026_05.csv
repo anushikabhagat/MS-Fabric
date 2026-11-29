@@ -1,0 +1,101 @@
+TransactionID,TransactionDate,CustomerID,ProductID,ProductName,Category,Region,SalesChannel,Salesperson,Quantity,UnitPrice,DiscountPct,NetSales,PaymentStatus
+2026050001,2026-05-16,C1001,P1004,Monitor,Electronics,East,Distributor,Meera,1,14500,15,12325.0,Paid
+2026050002,2026-05-02,C1003,P1006,Desk,Furniture,South,Distributor,Kabir,3,12500,5,35625.0,Paid
+2026050003,2026-05-12,C1051,P1009,Webcam,Electronics,Central,Online,Sana,6,4100,0,24600.0,Paid
+2026050004,2026-05-24,C1056,P1006,Desk,Furniture,West,Distributor,Sana,3,12500,0,37500.0,Paid
+2026050005,2026-05-22,C1076,P1009,Webcam,Electronics,South,Retail Store,Rohan,6,4100,0,24600.0,Paid
+2026050006,2026-05-23,C1074,P1003,Keyboard,Accessories,West,Distributor,Aarav,3,1800,0,5400.0,Paid
+2026050007,2026-05-08,C1073,P1010,Notebook,Stationery,North,Retail Store,Kabir,6,120,15,612.0,Paid
+2026050008,2026-05-11,C1022,P1002,Wireless Mouse,Accessories,North,Distributor,Sana,4,850,5,3230.0,Pending
+2026050009,2026-05-08,C1009,P1001,Laptop,Electronics,East,Retail Store,Diya,5,65000,0,325000.0,Paid
+2026050010,2026-05-24,C1054,P1001,Laptop,Electronics,South,Retail Store,Zoya,7,65000,10,409500.0,Pending
+2026050011,2026-05-27,C1062,P1006,Desk,Furniture,Central,Distributor,Meera,7,12500,0,87500.0,Paid
+2026050012,2026-05-10,C1003,P1008,USB-C Hub,Accessories,East,Retail Store,Diya,2,2400,0,4800.0,Paid
+2026050013,2026-05-06,C1010,P1006,Desk,Furniture,Central,Online,Sana,3,12500,10,33750.0,Refunded
+2026050014,2026-05-14,C1022,P1010,Notebook,Stationery,Central,Retail Store,Kabir,8,120,0,960.0,Paid
+2026050015,2026-05-07,C1053,P1002,Wireless Mouse,Accessories,Central,Distributor,Rohan,6,850,0,5100.0,Paid
+2026050016,2026-05-02,C1051,P1005,Office Chair,Furniture,Central,Distributor,Zoya,4,8200,0,32800.0,Paid
+2026050017,2026-05-14,C1012,P1001,Laptop,Electronics,East,Distributor,Zoya,6,65000,0,390000.0,Paid
+2026050018,2026-05-06,C1038,P1002,Wireless Mouse,Accessories,North,Retail Store,Diya,1,850,0,850.0,Paid
+2026050019,2026-05-22,C1034,P1007,Headphones,Electronics,North,Distributor,Vihaan,8,3200,10,23040.0,Paid
+2026050020,2026-05-06,C1058,P1006,Desk,Furniture,North,Retail Store,Zoya,7,12500,5,83125.0,Pending
+2026050021,2026-05-19,C1008,P1005,Office Chair,Furniture,South,Distributor,Diya,4,8200,5,31160.0,Paid
+2026050022,2026-05-08,C1071,P1006,Desk,Furniture,North,Retail Store,Vihaan,7,12500,15,74375.0,Refunded
+2026050023,2026-05-10,C1011,P1008,USB-C Hub,Accessories,West,Distributor,Aarav,4,2400,10,8640.0,Refunded
+2026050024,2026-05-25,C1058,P1010,Notebook,Stationery,South,Online,Meera,3,120,0,360.0,Paid
+2026050025,2026-05-03,C1056,P1003,Keyboard,Accessories,South,Distributor,Kabir,1,1800,10,1620.0,Refunded
+2026050026,2026-05-03,C1050,P1005,Office Chair,Furniture,Central,Retail Store,Sana,6,8200,0,49200.0,Paid
+2026050027,2026-05-26,C1080,P1009,Webcam,Electronics,Central,Distributor,Vihaan,8,4100,0,32800.0,Paid
+2026050028,2026-05-19,C1076,P1007,Headphones,Electronics,Central,Online,Diya,3,3200,0,9600.0,Refunded
+2026050029,2026-05-12,C1053,P1002,Wireless Mouse,Accessories,East,Retail Store,Zoya,5,850,15,3612.5,Refunded
+2026050030,2026-05-06,C1036,P1010,Notebook,Stationery,West,Online,Vihaan,8,120,0,960.0,Paid
+2026050031,2026-05-02,C1061,P1007,Headphones,Electronics,East,Retail Store,Aarav,6,3200,0,19200.0,Paid
+2026050032,2026-05-27,C1063,P1005,Office Chair,Furniture,North,Online,Kabir,5,8200,5,38950.0,Paid
+2026050033,2026-05-24,C1054,P1008,USB-C Hub,Accessories,Central,Distributor,Diya,6,2400,5,13680.0,Paid
+2026050034,2026-05-24,C1063,P1008,USB-C Hub,Accessories,Central,Retail Store,Aarav,4,2400,10,8640.0,Refunded
+2026050035,2026-05-23,C1065,P1003,Keyboard,Accessories,West,Online,Aarav,2,1800,5,3420.0,Paid
+2026050036,2026-05-08,C1005,P1004,Monitor,Electronics,West,Online,Sana,4,14500,0,58000.0,Paid
+2026050037,2026-05-17,C1051,P1005,Office Chair,Furniture,North,Distributor,Aarav,6,8200,10,44280.0,Paid
+2026050038,2026-05-15,C1023,P1006,Desk,Furniture,West,Distributor,Sana,8,12500,15,85000.0,Paid
+2026050039,2026-05-10,C1004,P1003,Keyboard,Accessories,West,Online,Kabir,5,1800,0,9000.0,Refunded
+2026050040,2026-05-22,C1027,P1004,Monitor,Electronics,East,Distributor,Vihaan,4,14500,0,58000.0,Refunded
+2026050041,2026-05-05,C1023,P1001,Laptop,Electronics,Central,Online,Meera,1,65000,10,58500.0,Paid
+2026050042,2026-05-14,C1049,P1010,Notebook,Stationery,East,Retail Store,Rohan,5,120,5,570.0,Paid
+2026050043,2026-05-27,C1080,P1008,USB-C Hub,Accessories,West,Distributor,Diya,5,2400,15,10200.0,Paid
+2026050044,2026-05-21,C1077,P1009,Webcam,Electronics,Central,Retail Store,Rohan,6,4100,15,20910.0,Paid
+2026050045,2026-05-09,C1042,P1008,USB-C Hub,Accessories,East,Retail Store,Rohan,2,2400,5,4560.0,Paid
+2026050046,2026-05-26,C1077,P1003,Keyboard,Accessories,West,Distributor,Sana,4,1800,0,7200.0,Paid
+2026050047,2026-05-09,C1054,P1001,Laptop,Electronics,West,Retail Store,Aarav,8,65000,5,494000.0,Refunded
+2026050048,2026-05-24,C1029,P1010,Notebook,Stationery,Central,Distributor,Zoya,4,120,5,456.0,Paid
+2026050049,2026-05-27,C1072,P1009,Webcam,Electronics,South,Retail Store,Diya,5,4100,0,20500.0,Pending
+2026050050,2026-05-25,C1024,P1003,Keyboard,Accessories,East,Distributor,Diya,5,1800,15,7650.0,Paid
+2026050051,2026-05-14,C1043,P1006,Desk,Furniture,East,Retail Store,Rohan,4,12500,5,47500.0,Pending
+2026050052,2026-05-28,C1075,P1002,Wireless Mouse,Accessories,Central,Distributor,Diya,8,850,0,6800.0,Pending
+2026050053,2026-05-17,C1039,P1004,Monitor,Electronics,West,Online,Kabir,2,14500,10,26100.0,Paid
+2026050054,2026-05-19,C1059,P1004,Monitor,Electronics,South,Retail Store,Kabir,6,14500,10,78300.0,Paid
+2026050055,2026-05-11,C1008,P1008,USB-C Hub,Accessories,North,Retail Store,Rohan,6,2400,0,14400.0,Paid
+2026050056,2026-05-26,C1012,P1003,Keyboard,Accessories,South,Distributor,Vihaan,3,1800,10,4860.0,Pending
+2026050057,2026-05-13,C1001,P1007,Headphones,Electronics,North,Distributor,Meera,7,3200,10,20160.0,Paid
+2026050058,2026-05-07,C1003,P1001,Laptop,Electronics,North,Distributor,Meera,6,65000,15,331500.0,Paid
+2026050059,2026-05-04,C1050,P1006,Desk,Furniture,Central,Distributor,Rohan,5,12500,0,62500.0,Paid
+2026050060,2026-05-10,C1059,P1002,Wireless Mouse,Accessories,Central,Distributor,Sana,1,850,5,807.5,Pending
+2026050061,2026-05-12,C1025,P1003,Keyboard,Accessories,South,Retail Store,Aarav,6,1800,10,9720.0,Paid
+2026050062,2026-05-24,C1003,P1004,Monitor,Electronics,Central,Distributor,Kabir,3,14500,0,43500.0,Paid
+2026050063,2026-05-21,C1033,P1006,Desk,Furniture,Central,Distributor,Aarav,1,12500,10,11250.0,Refunded
+2026050064,2026-05-02,C1015,P1001,Laptop,Electronics,West,Retail Store,Vihaan,2,65000,0,130000.0,Paid
+2026050065,2026-05-23,C1020,P1009,Webcam,Electronics,South,Distributor,Aarav,5,4100,10,18450.0,Paid
+2026050066,2026-05-09,C1080,P1007,Headphones,Electronics,Central,Distributor,Kabir,2,3200,15,5440.0,Pending
+2026050067,2026-05-04,C1014,P1002,Wireless Mouse,Accessories,West,Online,Meera,2,850,5,1615.0,Paid
+2026050068,2026-05-23,C1053,P1009,Webcam,Electronics,East,Online,Aarav,4,4100,5,15580.0,Refunded
+2026050069,2026-05-11,C1031,P1008,USB-C Hub,Accessories,North,Online,Diya,4,2400,10,8640.0,Paid
+2026050070,2026-05-03,C1066,P1010,Notebook,Stationery,North,Distributor,Diya,8,120,0,960.0,Paid
+2026050071,2026-05-09,C1060,P1004,Monitor,Electronics,North,Online,Kabir,8,14500,5,110200.0,Paid
+2026050072,2026-05-14,C1015,P1005,Office Chair,Furniture,North,Online,Aarav,6,8200,5,46740.0,Paid
+2026050073,2026-05-15,C1080,P1003,Keyboard,Accessories,East,Distributor,Diya,6,1800,5,10260.0,Paid
+2026050074,2026-05-13,C1052,P1006,Desk,Furniture,West,Retail Store,Vihaan,3,12500,0,37500.0,Pending
+2026050075,2026-05-05,C1008,P1007,Headphones,Electronics,South,Online,Vihaan,3,3200,0,9600.0,Refunded
+2026050076,2026-05-20,C1049,P1008,USB-C Hub,Accessories,East,Distributor,Aarav,8,2400,0,19200.0,Paid
+2026050077,2026-05-14,C1057,P1008,USB-C Hub,Accessories,North,Online,Rohan,8,2400,0,19200.0,Paid
+2026050078,2026-05-17,C1067,P1001,Laptop,Electronics,Central,Online,Vihaan,4,65000,5,247000.0,Paid
+2026050079,2026-05-05,C1072,P1008,USB-C Hub,Accessories,Central,Online,Aarav,6,2400,10,12960.0,Paid
+2026050080,2026-05-28,C1022,P1009,Webcam,Electronics,North,Retail Store,Sana,8,4100,10,29520.0,Paid
+2026050081,2026-05-17,C1029,P1006,Desk,Furniture,Central,Distributor,Vihaan,5,12500,0,62500.0,Pending
+2026050082,2026-05-15,C1074,P1004,Monitor,Electronics,West,Online,Zoya,2,14500,10,26100.0,Pending
+2026050083,2026-05-24,C1003,P1006,Desk,Furniture,North,Retail Store,Vihaan,2,12500,10,22500.0,Paid
+2026050084,2026-05-26,C1078,P1009,Webcam,Electronics,Central,Distributor,Rohan,1,4100,0,4100.0,Refunded
+2026050085,2026-05-11,C1047,P1009,Webcam,Electronics,North,Online,Zoya,4,4100,10,14760.0,Paid
+2026050086,2026-05-23,C1058,P1009,Webcam,Electronics,North,Online,Meera,8,4100,5,31160.0,Paid
+2026050087,2026-05-18,C1067,P1006,Desk,Furniture,East,Distributor,Diya,6,12500,5,71250.0,Paid
+2026050088,2026-05-27,C1053,P1003,Keyboard,Accessories,North,Retail Store,Meera,8,1800,0,14400.0,Paid
+2026050089,2026-05-15,C1025,P1002,Wireless Mouse,Accessories,East,Online,Vihaan,7,850,0,5950.0,Paid
+2026050090,2026-05-15,C1076,P1010,Notebook,Stationery,Central,Online,Zoya,2,120,10,216.0,Paid
+2026050091,2026-05-14,C1075,P1009,Webcam,Electronics,West,Distributor,Kabir,1,4100,15,3485.0,Refunded
+2026050092,2026-05-13,C1077,P1003,Keyboard,Accessories,Central,Retail Store,Vihaan,3,1800,0,5400.0,Pending
+2026050093,2026-05-13,C1044,P1010,Notebook,Stationery,East,Retail Store,Kabir,4,120,5,456.0,Paid
+2026050094,2026-05-28,C1041,P1007,Headphones,Electronics,Central,Distributor,Meera,5,3200,15,13600.0,Paid
+2026050095,2026-05-22,C1017,P1004,Monitor,Electronics,South,Distributor,Sana,5,14500,5,68875.0,Paid
+2026050096,2026-05-19,C1054,P1006,Desk,Furniture,Central,Retail Store,Vihaan,8,12500,15,85000.0,Paid
+2026050097,2026-05-13,C1019,P1009,Webcam,Electronics,North,Distributor,Aarav,2,4100,0,8200.0,Paid
+2026050098,2026-05-22,C1033,P1005,Office Chair,Furniture,South,Online,Rohan,3,8200,5,23370.0,Paid
+2026050099,2026-05-27,C1058,P1009,Webcam,Electronics,North,Distributor,Meera,1,4100,5,3895.0,Refunded
+2026050100,2026-05-26,C1037,P1007,Headphones,Electronics,North,Retail Store,Vihaan,4,3200,15,10880.0,Pending
